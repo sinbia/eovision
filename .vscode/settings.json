@@ -1,0 +1,6 @@
+{
+    "php.validate.enable": true,
+    "php.validate.executablePath": "C:/dev/php73/php.exe",
+    "php.validate.run": "onSave",
+    "intelephense.environment.phpVersion": "7.3.33"
+}

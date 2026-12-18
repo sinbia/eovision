@@ -1,0 +1,78 @@
+:root {
+  color-scheme: light;
+
+  --color-background: #f2f5f8;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f7fafb;
+  --color-surface-hover: #edf4f3;
+  --color-border: #dce4e9;
+  --color-text: #172531;
+  --color-text-secondary: #475866;
+  --color-text-muted: #617581;
+
+  --color-primary: #087c6c;
+  --color-primary-hover: #056759;
+  --color-primary-soft: #e1f4ef;
+  --color-on-primary: #ffffff;
+  --color-income: #08764a;
+  --color-expense: #b93846;
+  --color-income-soft: #eaf7ed;
+  --color-expense-soft: #fff0f1;
+  --color-transfer: #476583;
+  --color-transfer-soft: #eaf1f8;
+  --color-focus: #087c6c;
+
+  --color-hero-start: #e9f6f2;
+  --color-hero-end: #ffffff;
+  --color-hero-border: #b7ddd3;
+  --color-chart-1: #0e9688;
+  --color-chart-2: #61a8e2;
+  --color-chart-3: #9475c4;
+  --color-chart-4: #e2ae58;
+  --shadow-card: 0 3px 12px rgb(19 46 62 / 4%);
+  --shadow-popover: 0 10px 30px rgb(19 46 62 / 12%);
+
+  --font-sans: 'Pretendard', 'Noto Sans KR', 'Malgun Gothic', 'Apple SD Gothic Neo', system-ui, sans-serif;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --sidebar-width: 232px;
+  --content-max: 1320px;
+  --page-gutter: clamp(16px, 3vw, 40px);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --color-background: #0e1520;
+  --color-surface: #182332;
+  --color-surface-alt: #202d3d;
+  --color-surface-hover: #24384a;
+  --color-border: #2b3d50;
+  --color-text: #f0f5f8;
+  --color-text-secondary: #c2ceda;
+  --color-text-muted: #a2b3c2;
+
+  --color-primary: #5cddbd;
+  --color-primary-hover: #87ebd2;
+  --color-primary-soft: #203e3b;
+  --color-on-primary: #0e2924;
+  --color-income: #77e2ad;
+  --color-expense: #ff9d9e;
+  --color-income-soft: #203b36;
+  --color-expense-soft: #402d38;
+  --color-transfer: #b3cafa;
+  --color-transfer-soft: #2b3954;
+  --color-focus: #5cddbd;
+
+  --color-hero-start: #153c3b;
+  --color-hero-end: #182b38;
+  --color-hero-border: #345c57;
+  --color-chart-1: #5cddbd;
+  --color-chart-2: #72baf2;
+  --color-chart-3: #b39be4;
+  --color-chart-4: #e9bc70;
+  --shadow-card: 0 3px 12px rgb(0 0 0 / 10%);
+  --shadow-popover: 0 10px 30px rgb(0 0 0 / 28%);
+}
